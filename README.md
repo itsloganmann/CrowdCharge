@@ -1,5 +1,5 @@
 # CrowdCharge
-Peer-to-peer Electric Vehicle Chargers Network Web App
+Peer-to-peer Electric Vehicle Chargers Network Web App. 150+ chargers hosted and >200,000 miles charged.
 https://www.crowdcharge.net/
 ## Version 2.00 (May 2023 release):
 Features:
