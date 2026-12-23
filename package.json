@@ -14,7 +14,7 @@
     "bcryptjs": "^2.4.2",
     "cron": "^1.7.1",
     "express": "^4.16.4",
-    "hbs": "^4.0.4",
+    "hbs": "^4.4.0",
     "jsonwebtoken": "^9.0.2",
     "mongodb": "^3.2.3",
     "mongoose": "^5.11.15",
